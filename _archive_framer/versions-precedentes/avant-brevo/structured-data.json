@@ -1,0 +1,270 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://www.reign-invest.com/#website",
+      "url": "https://www.reign-invest.com/",
+      "name": "M&B by Reign",
+      "alternateName": "Reign Invest",
+      "description": "Créer sa société à Dubaï, même sans y vivre, et investir dans l'immobilier, accompagné en français : freezone, licence, banque, visa et achat immobilier avec DRN Real Estate.",
+      "inLanguage": "fr-FR",
+      "publisher": {
+        "@id": "https://www.reign-invest.com/#organization"
+      }
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://www.reign-invest.com/#organization",
+      "name": "M&B by Reign",
+      "alternateName": [
+        "Reign Invest",
+        "MB by Reign"
+      ],
+      "url": "https://www.reign-invest.com/",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://www.reign-invest.com/icon.png",
+        "width": 512,
+        "height": 512
+      },
+      "image": "https://www.reign-invest.com/assets/images/image-d71134b3.png",
+      "description": "Media & Brokerage by Reign FZCO, fondée par Imène Reign à Dubaï : accompagnement en français pour créer sa société à Dubaï, même sans y vivre (freezone, licence, banque, visa en option) et pour investir dans l'immobilier, en partenariat avec DRN Real Estate.",
+      "areaServed": {
+        "@type": "City",
+        "name": "Dubai",
+        "containedInPlace": {
+          "@type": "Country",
+          "name": "United Arab Emirates"
+        }
+      },
+      "knowsAbout": [
+        "Création de société à Dubaï",
+        "Société en freezone pour non-résident",
+        "Compte bancaire professionnel aux Émirats",
+        "Installation à Dubaï",
+        "Visa de résidence",
+        "Expatriation Dubaï",
+        "Investissement immobilier Dubaï",
+        "Golden Visa",
+        "Gestion locative",
+        "Immobilier off-plan",
+        "Dubai Marina",
+        "JVC",
+        "JLT",
+        "Palm Jumeirah",
+        "Downtown Dubai",
+        "Création de société en freezone"
+      ],
+      "founder": {
+        "@type": "Person",
+        "name": "Imène Reign"
+      },
+      "sameAs": [
+        "https://www.instagram.com/imene.reign/"
+      ]
+    },
+    {
+      "@type": "Service",
+      "@id": "https://www.reign-invest.com/#service-societe",
+      "name": "Création de société à Dubaï",
+      "description": "Création de société en freezone à Dubaï, à distance si besoin : choix de la freezone et de l'activité, licence, ouverture du compte bancaire, et en option visa de résident et installation. Accompagnement en français. Frais officiels présentés à part, à titre d'estimation.",
+      "provider": {
+        "@id": "https://www.reign-invest.com/#organization"
+      },
+      "areaServed": "Dubai",
+      "serviceType": "Company formation support",
+      "availableLanguage": "fr"
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://www.reign-invest.com/#webpage",
+      "url": "https://www.reign-invest.com/",
+      "name": "Créer ta société à Dubaï, en français | M&B by Reign",
+      "description": "Crée ta société en freezone à Dubaï, même sans y vivre. Imène Reign t'accompagne en français : licence, compte bancaire et, si tu le souhaites, visa et installation. Devis personnalisé en 2 minutes.",
+      "isPartOf": {
+        "@id": "https://www.reign-invest.com/#website"
+      },
+      "about": {
+        "@id": "https://www.reign-invest.com/#service-societe"
+      },
+      "primaryImageOfPage": {
+        "@type": "ImageObject",
+        "url": "https://www.reign-invest.com/installation/imene-portrait.jpg"
+      },
+      "inLanguage": "fr-FR",
+      "breadcrumb": {
+        "@id": "https://www.reign-invest.com/#breadcrumb"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://www.reign-invest.com/#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Accueil",
+          "item": "https://www.reign-invest.com/"
+        }
+      ]
+    },
+    {
+      "@type": "RealEstateAgent",
+      "@id": "https://www.reign-invest.com/immobilier#agent",
+      "name": "M&B by Reign",
+      "url": "https://www.reign-invest.com/immobilier",
+      "image": "https://www.reign-invest.com/assets/images/image-d71134b3.png",
+      "description": "Consultante immobilier francophone à Dubaï : sélection, achat et mise en location, en partenariat avec DRN Real Estate.",
+      "areaServed": "Dubai",
+      "parentOrganization": {
+        "@id": "https://www.reign-invest.com/#organization"
+      },
+      "makesOffer": [
+        {
+          "@id": "https://www.reign-invest.com/immobilier#service-real-estate"
+        },
+        {
+          "@id": "https://www.reign-invest.com/immobilier#service-gestion"
+        }
+      ]
+    },
+    {
+      "@type": "Service",
+      "@id": "https://www.reign-invest.com/immobilier#service-real-estate",
+      "name": "Achat immobilier à Dubaï",
+      "description": "Accompagnement en français pour acheter un bien à Dubaï : sélection personnalisée, achat sécurisé avec des professionnels, frais présentés à part.",
+      "provider": {
+        "@id": "https://www.reign-invest.com/#organization"
+      },
+      "areaServed": "Dubai",
+      "serviceType": "Real Estate Investment Advisory"
+    },
+    {
+      "@type": "Service",
+      "@id": "https://www.reign-invest.com/immobilier#service-gestion",
+      "name": "Mise en location et suivi à Dubaï",
+      "description": "Mise en location et gestion du bien sur place avec DRN Real Estate, et suivi régulier.",
+      "provider": {
+        "@id": "https://www.reign-invest.com/#organization"
+      },
+      "areaServed": "Dubai",
+      "serviceType": "Property Management"
+    },
+    {
+      "@type": "ItemList",
+      "@id": "https://www.reign-invest.com/immobilier#zones",
+      "name": "Quartiers où M&B by Reign accompagne ses clients à Dubaï",
+      "description": "Six quartiers de Dubaï, chacun pour un profil d'acheteur différent.",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Dubai Marina",
+          "description": "Appartements en tours, face à la marina et à la mer. Pour un quartier établi et animé."
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Downtown Dubai",
+          "description": "Appartements autour de la Burj Khalifa et du Dubai Mall. Pour un emplacement emblématique."
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "JVC",
+          "description": "Studios et appartements dans des résidences récentes. Pour un premier achat à budget maîtrisé."
+        },
+        {
+          "@type": "ListItem",
+          "position": 4,
+          "name": "JLT",
+          "description": "Appartements en tours autour des lacs, près de la Marina et du métro. Pour un budget intermédiaire."
+        },
+        {
+          "@type": "ListItem",
+          "position": 5,
+          "name": "Dubai South",
+          "description": "Quartier en développement, près du futur aéroport Al Maktoum. Pour un horizon long, souvent sur plan."
+        },
+        {
+          "@type": "ListItem",
+          "position": 6,
+          "name": "Palm Jumeirah",
+          "description": "Appartements et villas en bord de mer. Pour un projet très haut de gamme."
+        }
+      ]
+    },
+    {
+      "@type": "HowTo",
+      "@id": "https://www.reign-invest.com/immobilier#process",
+      "name": "Le process en 4 étapes pour acheter à Dubaï avec M&B by Reign",
+      "description": "Appel découverte, sélection personnalisée, achat sécurisé, puis mise en location et suivi.",
+      "step": [
+        {
+          "@type": "HowToStep",
+          "position": 1,
+          "name": "Appel découverte",
+          "text": "Comprendre ta situation : budget, objectifs, calendrier, sans pression."
+        },
+        {
+          "@type": "HowToStep",
+          "position": 2,
+          "name": "Sélection personnalisée",
+          "text": "Une shortlist de biens adaptés à ton profil, avec leurs points forts, leurs risques et tous les frais à prévoir."
+        },
+        {
+          "@type": "HowToStep",
+          "position": 3,
+          "name": "Achat sécurisé",
+          "text": "Mise en relation avec notaires, avocats et banques ; ta fiscalité se vérifie avec ton conseiller dans ton pays de résidence."
+        },
+        {
+          "@type": "HowToStep",
+          "position": 4,
+          "name": "Location et suivi",
+          "text": "Mise en location et gestion sur place avec DRN Real Estate, et suivi régulier."
+        }
+      ]
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://www.reign-invest.com/immobilier#webpage",
+      "url": "https://www.reign-invest.com/immobilier",
+      "name": "Investir à Dubaï | M&B by Reign — Consultante Immobilier Francophone",
+      "description": "Acheter ton bien à Dubaï, accompagné en français par Imène Reign, en partenariat avec DRN Real Estate : sélection, achat sécurisé, mise en location. Frais détaillés à part, sans promesse de rendement.",
+      "isPartOf": {
+        "@id": "https://www.reign-invest.com/#website"
+      },
+      "about": {
+        "@id": "https://www.reign-invest.com/immobilier#service-real-estate"
+      },
+      "primaryImageOfPage": {
+        "@type": "ImageObject",
+        "url": "https://www.reign-invest.com/installation/imene-laptop.jpg"
+      },
+      "inLanguage": "fr-FR",
+      "breadcrumb": {
+        "@id": "https://www.reign-invest.com/immobilier#breadcrumb"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://www.reign-invest.com/immobilier#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Accueil",
+          "item": "https://www.reign-invest.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Immobilier avec DRN",
+          "item": "https://www.reign-invest.com/immobilier"
+        }
+      ]
+    }
+  ]
+}

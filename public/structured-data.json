@@ -5,17 +5,22 @@
       "@type": "WebSite",
       "@id": "https://www.reign-invest.com/#website",
       "url": "https://www.reign-invest.com/",
-      "name": "M&B by Reign — Reign Invest",
+      "name": "M&B by Reign",
       "alternateName": "Reign Invest",
-      "description": "Investissement immobilier à Dubaï pour investisseurs francophones. Rendements 7-10%, Golden Visa, gestion locative.",
+      "description": "Créer sa société à Dubaï, que l'on y vive ou non, et investir dans l'immobilier avec DRN Real Estate, accompagné en français.",
       "inLanguage": "fr-FR",
-      "publisher": { "@id": "https://www.reign-invest.com/#organization" }
+      "publisher": {
+        "@id": "https://www.reign-invest.com/#organization"
+      }
     },
     {
       "@type": "Organization",
       "@id": "https://www.reign-invest.com/#organization",
       "name": "M&B by Reign",
-      "alternateName": ["Reign Invest", "MB by Reign"],
+      "alternateName": [
+        "Reign Invest",
+        "MB by Reign"
+      ],
       "url": "https://www.reign-invest.com/",
       "logo": {
         "@type": "ImageObject",
@@ -24,7 +29,7 @@
         "height": 512
       },
       "image": "https://www.reign-invest.com/assets/images/image-d71134b3.png",
-      "description": "Consultante immobilier et experte en expatriation à Dubaï. Accompagnement des investisseurs francophones de la sélection du bien à la gestion locative, en partenariat exclusif avec DRN Real Estate.",
+      "description": "Media & Brokerage by Reign FZCO, fondée par Imène Reign à Dubaï : création de société à Dubaï, que l'on y vive ou non (freezone, licence, visa de résident, banque), et immobilier en partenariat avec DRN Real Estate. Accompagnement en français.",
       "areaServed": {
         "@type": "City",
         "name": "Dubai",
@@ -34,140 +39,62 @@
         }
       },
       "knowsAbout": [
+        "Création de société à Dubaï",
+        "Société en freezone pour non-résident",
+        "Compte bancaire professionnel aux Émirats",
+        "Installation à Dubaï",
+        "Visa de résidence",
+        "Expatriation Dubaï",
         "Investissement immobilier Dubaï",
         "Golden Visa",
         "Gestion locative",
-        "Expatriation Dubaï",
         "Immobilier off-plan",
         "Dubai Marina",
         "JVC",
         "JLT",
         "Palm Jumeirah",
         "Downtown Dubai"
-      ]
-    },
-    {
-      "@type": "RealEstateAgent",
-      "@id": "https://www.reign-invest.com/#agent",
-      "name": "M&B by Reign",
-      "url": "https://www.reign-invest.com/",
-      "image": "https://www.reign-invest.com/assets/images/image-d71134b3.png",
-      "description": "Consultante immobilier et experte en expatriation à Dubaï pour investisseurs francophones.",
-      "areaServed": "Dubai",
-      "parentOrganization": { "@id": "https://www.reign-invest.com/#organization" },
-      "makesOffer": [
-        { "@id": "https://www.reign-invest.com/#service-real-estate" },
-        { "@id": "https://www.reign-invest.com/#service-gestion" }
+      ],
+      "founder": {
+        "@type": "Person",
+        "name": "Imène Reign"
+      },
+      "sameAs": [
+        "https://www.instagram.com/imene.reign/"
       ]
     },
     {
       "@type": "Service",
-      "@id": "https://www.reign-invest.com/#service-real-estate",
-      "name": "Achat immobilier à Dubaï",
-      "description": "Achetez votre premier bien à Dubaï en toute sécurité. Sélection personnalisée, structuration juridique et achat sécurisé avec des promoteurs sérieux.",
-      "provider": { "@id": "https://www.reign-invest.com/#organization" },
+      "@id": "https://www.reign-invest.com/#service-societe",
+      "name": "Création de société à Dubaï",
+      "description": "Création de société en freezone à Dubaï, que l'on y vive ou non : choix de la freezone et de l'activité, licence, visa de résident, ouverture du compte bancaire, et accompagnement complet jusqu'à l'installation si besoin. Accompagnement en français. Frais officiels présentés à part, à titre d'estimation.",
+      "provider": {
+        "@id": "https://www.reign-invest.com/#organization"
+      },
       "areaServed": "Dubai",
-      "serviceType": "Real Estate Investment Advisory"
-    },
-    {
-      "@type": "Service",
-      "@id": "https://www.reign-invest.com/#service-gestion",
-      "name": "Gestion locative à Dubaï",
-      "description": "Gestion locative complète de votre bien à Dubaï depuis le monde entier. Mise en location, suivi et perception des loyers.",
-      "provider": { "@id": "https://www.reign-invest.com/#organization" },
-      "areaServed": "Dubai",
-      "serviceType": "Property Management"
-    },
-    {
-      "@type": "ItemList",
-      "@id": "https://www.reign-invest.com/#zones",
-      "name": "Zones d'investissement recommandées à Dubaï",
-      "description": "Sélection exclusive de zones à demande locative prouvée pour 2026.",
-      "itemListElement": [
-        {
-          "@type": "ListItem",
-          "position": 1,
-          "name": "Dubai Marina",
-          "description": "Blue chip de Dubaï. Rendement brut 6-8%. Entrée ≈ 300-800K €. Liquidité maximale."
-        },
-        {
-          "@type": "ListItem",
-          "position": 2,
-          "name": "JVC",
-          "description": "Meilleur ratio entrée/rendement. Rendement 7-9%. Entrée ≈ 170-490K €."
-        },
-        {
-          "@type": "ListItem",
-          "position": 3,
-          "name": "Downtown Dubai",
-          "description": "Valeur refuge. Rendement 6-5%. Entrée ≈ 600K-2M €. Liquidité très forte."
-        },
-        {
-          "@type": "ListItem",
-          "position": 4,
-          "name": "JLT",
-          "description": "Meilleur rendement DLD Q1. Rendement 8,1%. Entrée ≈ 160-500K €."
-        },
-        {
-          "@type": "ListItem",
-          "position": 5,
-          "name": "Dubai South",
-          "description": "Zone émergente. Appréciation +15-20% sur 24 mois. Entrée ≈ 150-300K €."
-        },
-        {
-          "@type": "ListItem",
-          "position": 6,
-          "name": "Palm Jumeirah",
-          "description": "Ultra-premium. Golden Visa accessible. Entrée à partir de 1,5M €."
-        }
-      ]
-    },
-    {
-      "@type": "HowTo",
-      "@id": "https://www.reign-invest.com/#process",
-      "name": "Notre process en 4 étapes pour investir à Dubaï",
-      "description": "Méthode structurée pour investir à Dubaï : analyse, sélection, achat sécurisé et gestion locative.",
-      "step": [
-        {
-          "@type": "HowToStep",
-          "position": 1,
-          "name": "Appel découverte",
-          "text": "Comprendre votre budget, objectifs et horizon d'investissement lors d'un échange honnête sans pression."
-        },
-        {
-          "@type": "HowToStep",
-          "position": 2,
-          "name": "Sélection personnalisée",
-          "text": "Shortlist de biens avec analyse de rendement, risques et projection sur 3/5 ans."
-        },
-        {
-          "@type": "HowToStep",
-          "position": 3,
-          "name": "Structuration et achat sécurisé",
-          "text": "Connexion aux notaires, avocats et banques partenaires pour un montage juridique et fiscal optimisé."
-        },
-        {
-          "@type": "HowToStep",
-          "position": 4,
-          "name": "Mise en location et suivi",
-          "text": "Gestion locative locale, perception des loyers et suivi régulier de votre investissement."
-        }
-      ]
+      "serviceType": "Company formation support",
+      "availableLanguage": "fr"
     },
     {
       "@type": "WebPage",
       "@id": "https://www.reign-invest.com/#webpage",
       "url": "https://www.reign-invest.com/",
-      "name": "Investir à Dubaï | M&B by Reign — Consultante Immobilier Francophone",
-      "description": "M&B by Reign accompagne les investisseurs francophones dans l'acquisition de biens à Dubaï — de la sélection du bien jusqu'à la gestion locative, en partenariat exclusif avec DRN Real Estate.",
-      "isPartOf": { "@id": "https://www.reign-invest.com/#website" },
-      "about": { "@id": "https://www.reign-invest.com/#organization" },
+      "name": "Créer ta société à Dubaï, en français | M&B by Reign",
+      "description": "Crée ta société à Dubaï, que tu y vives ou non. Imène Reign t'accompagne en français : société, visa de résident, compte bancaire et immobilier avec DRN. Devis personnalisé en 2 minutes.",
+      "isPartOf": {
+        "@id": "https://www.reign-invest.com/#website"
+      },
+      "about": {
+        "@id": "https://www.reign-invest.com/#service-societe"
+      },
       "primaryImageOfPage": {
         "@type": "ImageObject",
-        "url": "https://www.reign-invest.com/assets/images/image-d71134b3.png"
+        "url": "https://www.reign-invest.com/installation/imene-portrait-fond-noir.jpg"
       },
       "inLanguage": "fr-FR",
-      "breadcrumb": { "@id": "https://www.reign-invest.com/#breadcrumb" }
+      "breadcrumb": {
+        "@id": "https://www.reign-invest.com/#breadcrumb"
+      }
     },
     {
       "@type": "BreadcrumbList",
@@ -178,6 +105,84 @@
           "position": 1,
           "name": "Accueil",
           "item": "https://www.reign-invest.com/"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://www.reign-invest.com/#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Faut-il habiter à Dubaï pour y créer sa société ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Non. En freezone, tu peux créer et détenir 100 % de ta société sans visa de résident, et faire les démarches à distance. Le visa devient utile si tu veux venir vivre ici, et il facilite souvent l'ouverture du compte bancaire."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Et ma fiscalité si je continue à vivre en France ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "C'est le premier point à vérifier. Une société est en principe imposée là où elle est réellement dirigée : si tu la gères depuis la France, l'administration française peut considérer qu'elle y est imposable. Avoir une société à Dubaï ne veut donc pas dire payer moins d'impôts. Ta situation dépend de ton pays de résidence : vérifie-la avec ton conseiller fiscal. Je peux te mettre en relation avec des experts qui connaissent les deux systèmes."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Je peux avoir un visa de résident sans vivre à Dubaï ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Oui. Ta société peut te permettre d'obtenir ton visa de résident même si tu continues à vivre dans ton pays : quelques jours sur place suffisent pour la visite médicale et l'Emirates ID. À savoir : en principe, ce visa peut être annulé si tu restes plus de 6 mois d'affilée hors des Émirats, et il ne change pas à lui seul ta résidence fiscale. Vérifie ta situation avec ton conseiller."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Et le compte bancaire, sans être résident ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "C'est possible, mais plus exigeant : toutes les banques n'acceptent pas les dirigeants non-résidents, le dépôt minimum peut être plus élevé et il faut souvent compter quelques semaines. Je prépare ton dossier et je te présente aux banques qui acceptent ton profil. La décision finale reste celle de la banque."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "À qui je paie les frais officiels ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Directement à la freezone et aux autorités, sur facture à ton nom ou au nom de ta société. Tu ne paies à M&B by Reign que mon accompagnement. Ainsi, tu vois exactement ce qui va où."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Combien de temps ça prend ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "En général 1 à 2 semaines pour la licence, puis quelques semaines de plus pour le compte bancaire. Pour une installation complète avec visa et logement, compte 4 à 8 semaines. Ton calendrier précis t'est donné pendant l'appel."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Et si je veux venir vivre à Dubaï plus tard ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Ta société peut ensuite te permettre d'obtenir ton visa de résident, selon le nombre de visas prévu par ta licence. Tu viens alors quelques jours : la visite médicale et la prise d'empreintes pour l'Emirates ID se font sur place. Ta famille peut suivre avec ses propres visas. Je t'organise tous les rendez-vous."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Pourquoi passer par toi plutôt que par un cabinet ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Un cabinet crée ta société. Moi, je t'accompagne personnellement, en français : le bon choix de freezone, ton visa, la banque, tes obligations de chaque année, et l'installation si tu viens vivre ici. Avec les conseils de quelqu'un qui a créé sa propre société à Dubaï."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Comment se passe le paiement ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "L'accompagnement se règle en deux fois : la moitié à la signature, l'autre moitié à la remise de ta licence. Les frais officiels sont payés au fur et à mesure, directement aux organismes concernés. Tout est détaillé dans ton devis."
+          }
         }
       ]
     }

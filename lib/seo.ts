@@ -3,10 +3,11 @@ export const SITE_URL = "https://www.reign-invest.com";
 export const SEO = {
   siteName: "M&B by Reign",
   brand: "Reign Invest",
-  title:
-    "Investir à Dubaï | M&B by Reign — Consultante Immobilier Francophone",
+  // Utilisé seulement par les pages rendues par Next.js (la 404).
+  // Les pages « / » et « /immobilier » sont des fichiers HTML statiques avec leur propre <head>.
+  title: "Créer ta société à Dubaï, en français | M&B by Reign",
   description:
-    "M&B by Reign accompagne les investisseurs francophones dans l'acquisition de biens à Dubaï — de la sélection du bien jusqu'à la gestion locative, en partenariat exclusif avec DRN Real Estate.",
+    "Création de société à Dubaï, que tu y vives ou non, et immobilier avec DRN Real Estate : Imène Reign t'accompagne en français.",
   keywords: [
     "investir à Dubaï",
     "investissement immobilier Dubaï",
@@ -26,7 +27,7 @@ export const SEO = {
     "Palm Jumeirah",
   ],
   locale: "fr_FR",
-  themeColor: "#3D0E3D",
+  themeColor: "#0F1B2D",
   ogImage: "/assets/images/image-d71134b3.png",
   ogImageWidth: 1420,
   ogImageHeight: 710,

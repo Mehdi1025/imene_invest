@@ -1,0 +1,191 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://www.reign-invest.com/#website",
+      "url": "https://www.reign-invest.com/",
+      "name": "M&B by Reign",
+      "alternateName": "Reign Invest",
+      "description": "Créer sa société à Dubaï, que l'on y vive ou non, investir dans l'immobilier avec DRN Real Estate et se former avec The Reign Method, accompagné en français.",
+      "inLanguage": "fr-FR",
+      "publisher": {
+        "@id": "https://www.reign-invest.com/#organization"
+      }
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://www.reign-invest.com/#organization",
+      "name": "M&B by Reign",
+      "alternateName": [
+        "Reign Invest",
+        "MB by Reign"
+      ],
+      "url": "https://www.reign-invest.com/",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://www.reign-invest.com/icon.png",
+        "width": 512,
+        "height": 512
+      },
+      "image": "https://www.reign-invest.com/assets/images/image-d71134b3.png",
+      "description": "Media & Brokerage by Reign FZCO, fondée par Imène Reign à Dubaï : création de société à Dubaï, que l'on y vive ou non (freezone, licence, visa de résident, banque), immobilier en partenariat avec DRN Real Estate, et la formation The Reign Method. Accompagnement en français.",
+      "areaServed": {
+        "@type": "City",
+        "name": "Dubai",
+        "containedInPlace": {
+          "@type": "Country",
+          "name": "United Arab Emirates"
+        }
+      },
+      "knowsAbout": [
+        "Création de société à Dubaï",
+        "Société en freezone pour non-résident",
+        "The Reign Method",
+        "Compte bancaire professionnel aux Émirats",
+        "Installation à Dubaï",
+        "Visa de résidence",
+        "Expatriation Dubaï",
+        "Investissement immobilier Dubaï",
+        "Golden Visa",
+        "Gestion locative",
+        "Immobilier off-plan",
+        "Dubai Marina",
+        "JVC",
+        "JLT",
+        "Palm Jumeirah",
+        "Downtown Dubai"
+      ],
+      "founder": {
+        "@type": "Person",
+        "name": "Imène Reign"
+      },
+      "sameAs": [
+        "https://www.instagram.com/imene.reign/"
+      ]
+    },
+    {
+      "@type": "Service",
+      "@id": "https://www.reign-invest.com/#service-societe",
+      "name": "Création de société à Dubaï",
+      "description": "Création de société en freezone à Dubaï, que l'on y vive ou non : choix de la freezone et de l'activité, licence, visa de résident, ouverture du compte bancaire, et accompagnement complet jusqu'à l'installation si besoin. Accompagnement en français. Frais officiels présentés à part, à titre d'estimation.",
+      "provider": {
+        "@id": "https://www.reign-invest.com/#organization"
+      },
+      "areaServed": "Dubai",
+      "serviceType": "Company formation support",
+      "availableLanguage": "fr"
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://www.reign-invest.com/#webpage",
+      "url": "https://www.reign-invest.com/",
+      "name": "Créer ta société à Dubaï, en français | M&B by Reign",
+      "description": "Crée ta société à Dubaï, que tu y vives ou non. Imène Reign t'accompagne en français : société, visa de résident, immobilier avec DRN et The Reign Method. Devis personnalisé en 2 minutes.",
+      "isPartOf": {
+        "@id": "https://www.reign-invest.com/#website"
+      },
+      "about": {
+        "@id": "https://www.reign-invest.com/#service-societe"
+      },
+      "primaryImageOfPage": {
+        "@type": "ImageObject",
+        "url": "https://www.reign-invest.com/installation/imene-portrait-fond-noir.jpg"
+      },
+      "inLanguage": "fr-FR",
+      "breadcrumb": {
+        "@id": "https://www.reign-invest.com/#breadcrumb"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://www.reign-invest.com/#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Accueil",
+          "item": "https://www.reign-invest.com/"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://www.reign-invest.com/#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Faut-il habiter à Dubaï pour y créer sa société ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Non. En freezone, tu peux créer et détenir 100 % de ta société sans visa de résident, et faire les démarches à distance. Le visa devient utile si tu veux venir vivre ici, et il facilite souvent l'ouverture du compte bancaire."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Et ma fiscalité si je continue à vivre en France ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "C'est le premier point à vérifier. Une société est en principe imposée là où elle est réellement dirigée : si tu la gères depuis la France, l'administration française peut considérer qu'elle y est imposable. Avoir une société à Dubaï ne veut donc pas dire payer moins d'impôts. Ta situation dépend de ton pays de résidence : vérifie-la avec ton conseiller fiscal. Je peux te mettre en relation avec des experts qui connaissent les deux systèmes."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Je peux avoir un visa de résident sans vivre à Dubaï ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Oui. Ta société peut te permettre d'obtenir ton visa de résident même si tu continues à vivre dans ton pays : quelques jours sur place suffisent pour la visite médicale et l'Emirates ID. À savoir : en principe, ce visa peut être annulé si tu restes plus de 6 mois d'affilée hors des Émirats, et il ne change pas à lui seul ta résidence fiscale. Vérifie ta situation avec ton conseiller."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Et le compte bancaire, sans être résident ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "C'est possible, mais plus exigeant : toutes les banques n'acceptent pas les dirigeants non-résidents, le dépôt minimum peut être plus élevé et il faut souvent compter quelques semaines. Je prépare ton dossier et je te présente aux banques qui acceptent ton profil. La décision finale reste celle de la banque."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "À qui je paie les frais officiels ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Directement à la freezone et aux autorités, sur facture à ton nom ou au nom de ta société. Tu ne paies à M&B by Reign que mon accompagnement. Ainsi, tu vois exactement ce qui va où."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Combien de temps ça prend ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "En général 1 à 2 semaines pour la licence, puis quelques semaines de plus pour le compte bancaire. Pour une installation complète avec visa et logement, compte 4 à 8 semaines. Ton calendrier précis t'est donné pendant l'appel."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Et si je veux venir vivre à Dubaï plus tard ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Ta société peut ensuite te permettre d'obtenir ton visa de résident, selon le nombre de visas prévu par ta licence. Tu viens alors quelques jours : la visite médicale et la prise d'empreintes pour l'Emirates ID se font sur place. Ta famille peut suivre avec ses propres visas. Je t'organise tous les rendez-vous."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Pourquoi passer par toi plutôt que par un cabinet ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Un cabinet crée ta société. Moi, je t'accompagne personnellement, en français : le bon choix de freezone, ton visa, la banque, tes obligations de chaque année, et l'installation si tu viens vivre ici. Avec les conseils de quelqu'un qui a créé sa propre société à Dubaï."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Comment se passe le paiement ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "L'accompagnement se règle en deux fois : la moitié à la signature, l'autre moitié à la remise de ta licence. Les frais officiels sont payés au fur et à mesure, directement aux organismes concernés. Tout est détaillé dans ton devis."
+          }
+        }
+      ]
+    }
+  ]
+}

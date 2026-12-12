@@ -1,0 +1,37 @@
+{
+  "id": "https://www.reign-invest.com/",
+  "name": "M&B by Reign — Ta société et ton immobilier à Dubaï",
+  "short_name": "Reign Invest",
+  "description": "Créer ta société à Dubaï, que tu y vives ou non, acheter un bien immobilier avec DRN Real Estate, accompagné en français par Imène Reign.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#F6F0E6",
+  "theme_color": "#260029",
+  "lang": "fr-FR",
+  "orientation": "portrait-primary",
+  "categories": [
+    "business",
+    "finance",
+    "real estate"
+  ],
+  "icons": [
+    {
+      "src": "/icon.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/icon.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    },
+    {
+      "src": "/apple-touch-icon.png",
+      "sizes": "180x180",
+      "type": "image/png"
+    }
+  ]
+}

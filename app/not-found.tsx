@@ -1,24 +1,8 @@
-import Link from "next/link";
-
+// Liens en <a> classiques : "/" et "/immobilier" sont des fichiers HTML statiques (réécritures), pas des routes Next.
 export default function NotFound() {
   return (
     <>
       <style>{`
-        :root {
-          --color-background: #ffffff;
-          --color-primary: #333;
-          --color-secondary: #888;
-          --color-tint: #0099ff;
-          --font-size-body: 12px;
-          --font-size-title: 12px;
-        }
-        @media (prefers-color-scheme: dark) {
-          :root {
-            --color-background: #000000;
-            --color-primary: #fff;
-            --color-secondary: #888;
-          }
-        }
         html, body {
           padding: 0;
           margin: 0;
@@ -29,55 +13,46 @@ export default function NotFound() {
           display: flex;
           justify-content: center;
           align-items: center;
-          font-size: var(--font-size-body);
-          background: var(--color-background);
+          background: #0F1B2D;
+          color: #F6F0E6;
+          font: 16px/1.6 "DM Sans", -apple-system, BlinkMacSystemFont, "Helvetica Neue", Arial, sans-serif;
         }
         main {
           box-sizing: border-box;
-          font-family: "Inter", sans-serif;
-          font-weight: 500;
-          max-width: 240px;
+          max-width: 520px;
           width: 100%;
-          display: flex;
-          align-items: center;
-          flex-direction: column;
-          padding: 0 20px;
-          text-wrap: balance;
+          padding: 48px 24px;
+          text-align: center;
         }
-        .framer-logo { color: var(--color-primary); margin-bottom: 20px; }
-        .title { margin: 0 0 10px 0; font-size: var(--font-size-title); color: var(--color-primary); text-align: center; }
-        .description { color: var(--color-secondary); margin-bottom: 20px; line-height: 1.5em; text-align: center; }
-        .btn--back {
-          background-color: var(--color-tint);
-          color: #ffffff;
-          padding-left: 8px;
-          padding-right: 8px;
-          border-radius: 8px;
-          line-height: 30px;
-          height: 30px;
-          text-decoration: none;
+        .logo { width: 72px; height: 72px; object-fit: contain; margin: 0 auto 28px; display: block; }
+        .code { color: #C9A96E; font-weight: 700; letter-spacing: .12em; font-size: 14px; margin: 0 0 10px; }
+        h1 {
+          font-family: "Cormorant Garamond", Georgia, serif;
+          font-weight: 600;
+          font-size: 40px;
+          line-height: 1.1;
+          margin: 0 0 14px;
         }
-        .btn--back:hover { opacity: 0.75; transition: all 0.2s; }
+        p.txt { color: #C9D1DC; margin: 0 0 30px; }
+        .links { display: flex; flex-wrap: wrap; gap: 12px; justify-content: center; }
+        .btn {
+          display: inline-flex; align-items: center; justify-content: center;
+          min-height: 50px; padding: 0 24px; border-radius: 999px;
+          font-weight: 700; text-decoration: none;
+        }
+        .gold { background: #C9A96E; color: #0F1B2D; }
+        .line { border: 1.5px solid #C9A96E; color: #F6F0E6; }
+        .btn:focus-visible { outline: 3px solid #C9A96E; outline-offset: 3px; }
       `}</style>
       <main>
-        <div className="logo">
-          <svg
-            xmlns="http://www.w3.org/2000/svg"
-            width="14"
-            height="21"
-            fill="currentColor"
-            className="framer-logo"
-          >
-            <path d="M 14 0 L 14 7 L 7 7 L 0 0 Z M 14 14 L 7 14 L 7 21 L 0 14 L 0 7 L 7 7 Z" />
-          </svg>
+        <img className="logo" src="/installation/logo-blanc.png" alt="M&B by Reign" />
+        <p className="code">ERREUR 404</p>
+        <h1>Cette page n&apos;existe pas.</h1>
+        <p className="txt">Le lien est peut-être ancien ou mal copié. Tu peux repartir d&apos;ici :</p>
+        <div className="links">
+          <a href="/" className="btn gold">Ma société à Dubaï</a>
+          <a href="/immobilier" className="btn line">Immobilier avec DRN</a>
         </div>
-        <h1 className="title">Page Not Found</h1>
-        <div className="description">
-          The page you are looking for does not exist or may have been moved.
-        </div>
-        <Link href="/" role="button" className="btn--back">
-          Back to Home
-        </Link>
       </main>
     </>
   );

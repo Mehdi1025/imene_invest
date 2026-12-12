@@ -1,9 +1,11 @@
 import type { Metadata } from "next";
 import { SEO, SITE_URL } from "@/lib/seo";
 
+// Next.js ne rend plus que la page 404 : « / » et « /immobilier » sont des fichiers HTML
+// statiques (public/index-installation.html et public/immobilier.html) avec leur propre <head>.
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
-  title: SEO.title,
+  title: "Page introuvable | M&B by Reign",
   description: SEO.description,
   keywords: [...SEO.keywords],
   authors: [{ name: SEO.siteName }],
@@ -12,15 +14,8 @@ export const metadata: Metadata = {
   applicationName: SEO.brand,
   category: "Real Estate",
   robots: {
-    index: true,
+    index: false,
     follow: true,
-    googleBot: {
-      index: true,
-      follow: true,
-      "max-image-preview": "large",
-      "max-snippet": -1,
-      "max-video-preview": -1,
-    },
   },
   openGraph: {
     type: "website",
@@ -53,13 +48,6 @@ export const metadata: Metadata = {
     shortcut: SEO.favicon,
   },
   manifest: "/site.webmanifest",
-  alternates: {
-    canonical: `${SITE_URL}/`,
-    languages: {
-      "fr-FR": `${SITE_URL}/`,
-      "x-default": `${SITE_URL}/`,
-    },
-  },
   other: {
     "geo.region": "AE-DU",
     "geo.placename": "Dubai",
