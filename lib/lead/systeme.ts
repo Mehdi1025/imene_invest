@@ -63,12 +63,27 @@ function preparerChamps(): Promise<Set<string>> {
 }
 
 const tags = new Map<string, Promise<number>>();
+
+/** Liste les tags (limit API : 10–100). Le paramètre `query` rate souvent un tag déjà créé à la main → 422 à la création. */
+async function listerTags(): Promise<{ id: number; name: string }[]> {
+  const { items = [] } = await api<{ items?: { id: number; name: string }[] }>('liste des tags', 'GET', '/tags?limit=100');
+  return items;
+}
+
 function idDuTag(nom: string): Promise<number> {
   if (!tags.has(nom)) tags.set(nom, (async () => {
-    const { items = [] } = await api<{ items?: { id: number; name: string }[] }>('recherche du tag ' + nom, 'GET', '/tags?limit=100&query=' + encodeURIComponent(nom));
-    const t = items.find((x) => x.name === nom);
-    if (t) return t.id;
-    return (await api<{ id: number }>('création du tag ' + nom, 'POST', '/tags', { name: nom })).id;
+    const existant = (await listerTags()).find((x) => x.name === nom);
+    if (existant) return existant.id;
+    try {
+      return (await api<{ id: number }>('création du tag ' + nom, 'POST', '/tags', { name: nom })).id;
+    } catch (e) {
+      // Tag créé entre-temps (double envoi ou déjà présent sous le même nom)
+      if (e instanceof ErreurSysteme && e.statut === 422) {
+        const retry = (await listerTags()).find((x) => x.name === nom);
+        if (retry) return retry.id;
+      }
+      throw e;
+    }
   })().catch((e) => { tags.delete(nom); throw e; }));
   return tags.get(nom) as Promise<number>;
 }
