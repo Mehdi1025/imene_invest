@@ -64,26 +64,46 @@ function preparerChamps(): Promise<Set<string>> {
 
 const tags = new Map<string, Promise<number>>();
 
-/** Liste les tags (limit API : 10–100). Le paramètre `query` rate souvent un tag déjà créé à la main → 422 à la création. */
+/** IDs fixes sur Vercel si le forfait Systeme.io ne permet plus de créer des tags via l'API. */
+const TAG_ID_ENV: Record<string, string> = {
+  'devis-dubai': 'SYSTEME_TAG_DEVIS_ID',
+  'guide-immo': 'SYSTEME_TAG_GUIDE_ID',
+};
+
+/** Liste les tags (limit API : 10–100, pagination si besoin). */
 async function listerTags(): Promise<{ id: number; name: string }[]> {
-  const { items = [] } = await api<{ items?: { id: number; name: string }[] }>('liste des tags', 'GET', '/tags?limit=100');
-  return items;
+  const parId = new Map<number, { id: number; name: string }>();
+  for (let page = 1; page <= 20; page++) {
+    const chemin = page === 1 ? '/tags?limit=100' : `/tags?limit=100&page=${page}`;
+    let items: { id: number; name: string }[];
+    try {
+      ({ items = [] } = await api<{ items?: { id: number; name: string }[] }>('liste des tags', 'GET', chemin));
+    } catch (e) {
+      if (page === 1) throw e;
+      break;
+    }
+    items.forEach((t) => parId.set(t.id, t));
+    if (items.length < 100) break;
+  }
+  return [...parId.values()];
 }
 
 function idDuTag(nom: string): Promise<number> {
   if (!tags.has(nom)) tags.set(nom, (async () => {
+    const varEnv = TAG_ID_ENV[nom];
+    if (varEnv) {
+      const brut = (process.env[varEnv] || '').trim();
+      const id = parseInt(brut, 10);
+      if (id > 0) return id;
+    }
     const existant = (await listerTags()).find((x) => x.name === nom);
     if (existant) return existant.id;
-    try {
-      return (await api<{ id: number }>('création du tag ' + nom, 'POST', '/tags', { name: nom })).id;
-    } catch (e) {
-      // Tag créé entre-temps (double envoi ou déjà présent sous le même nom)
-      if (e instanceof ErreurSysteme && e.statut === 422) {
-        const retry = (await listerTags()).find((x) => x.name === nom);
-        if (retry) return retry.id;
-      }
-      throw e;
-    }
+    // Pas de POST /tags : certains forfaits renvoient 422 « upgrade your plan to create more tags ».
+    throw new ErreurSysteme(
+      422,
+      'tag introuvable',
+      `Tag « ${nom} » absent de Systeme.io. Crée-le dans Contacts > Tags (ou supprime d'anciens tags si la limite est atteinte), ou définis ${varEnv || 'SYSTEME_TAG_*_ID'} sur Vercel avec l'ID numérique du tag.`,
+    );
   })().catch((e) => { tags.delete(nom); throw e; }));
   return tags.get(nom) as Promise<number>;
 }

@@ -7,8 +7,10 @@
    de Systeme.io, déclenchées par l'ajout du tag.
 
    Variables d'environnement (Vercel > Settings > Environment Variables) :
-     SYSTEME_API_KEY     la clé API publique Systeme.io (secrète). Absente = MODE TEST : rien n'est envoyé.
-     SHEET_WEBHOOK_URL   facultatif : copie de secours des devis vers le Google Apps Script (…/exec)
+     SYSTEME_API_KEY       la clé API publique Systeme.io (secrète). Absente = MODE TEST : rien n'est envoyé.
+     SYSTEME_TAG_DEVIS_ID  facultatif : ID numérique du tag « devis-dubai » si création auto impossible (limite forfait).
+     SYSTEME_TAG_GUIDE_ID  facultatif : ID numérique du tag « guide-immo ».
+     SHEET_WEBHOOK_URL     facultatif : copie de secours des devis vers le Google Apps Script (…/exec)
    ===================================================================== */
 import { NextResponse } from 'next/server';
 import { calculerProfil, calculerScore, calculerTags, estRobot, nettoyer, verifier, type Demande } from '@/lib/lead/regles';
